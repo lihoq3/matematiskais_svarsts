@@ -1,0 +1,6 @@
+scenario_name,length_m,gravity_ms2,theta0_deg,v0_ms,mass_kg,damping_1s,pivot_amp_m,pivot_period_s,duration_s
+Mazās svārstības (Zeme),0.7,9.81,30.0,0.0,0.10,0.0,0.0,2.0,10.0
+Liela amplitūda (nelineārs),1.0,9.81,75.0,0.0,0.20,0.0,0.0,2.0,10.0
+Slāpētas svārstības (gaisa berze),0.7,9.81,30.0,0.0,0.10,0.15,0.0,2.0,12.0
+Piekāruma punkta svārstības,0.7,9.81,20.0,0.0,0.10,0.05,0.10,1.5,12.0
+Svārsts uz Mēness,1.0,1.62,30.0,0.0,0.10,0.0,0.0,2.0,15.0
